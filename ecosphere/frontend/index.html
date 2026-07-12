@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EcoSphere · ESG Management Platform</title>
+<link rel="stylesheet" href="css/style.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.0/chart.umd.min.js"></script>
+</head>
+<body>
+<div class="app">
+
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-mark"></div>
+      <div class="brand-text">
+        <b>EcoSphere</b>
+        <span>ESG Platform</span>
+      </div>
+    </div>
+
+    <nav class="nav-group" id="nav">
+      <div class="nav-item" data-view="dashboard"><span class="dot"></span> Dashboard</div>
+      <div class="nav-label" style="margin-top:14px;">Core Modules</div>
+      <div class="nav-item" data-view="environmental"><span class="dot"></span> Environmental</div>
+      <div class="nav-item" data-view="social"><span class="dot"></span> Social</div>
+      <div class="nav-item" data-view="governance"><span class="dot"></span> Governance</div>
+      <div class="nav-item" data-view="gamification"><span class="dot"></span> Gamification</div>
+      <div class="nav-label" style="margin-top:14px;">Insights</div>
+      <div class="nav-item" data-view="reports"><span class="dot"></span> Reports</div>
+      <div class="nav-item" data-view="settings"><span class="dot"></span> Settings</div>
+    </nav>
+
+    <div class="sidebar-footer">
+      EcoSphere v1.0<br>
+      Connected: <span id="api-status" class="mono">checking…</span>
+    </div>
+  </aside>
+
+  <main id="main-content">
+    <div class="loading-bar hidden" id="loading-bar"><div class="runner"></div></div>
+    <div id="view-root"></div>
+  </main>
+
+</div>
+
+<div id="toast-stack"></div>
+<div id="modal-root"></div>
+
+<script src="js/app.js"></script>
+</body>
+</html>
